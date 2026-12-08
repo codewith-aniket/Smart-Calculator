@@ -1,0 +1,14 @@
+{
+  "name": "smart-calculator-challenge",
+  "version": "1.0.0",
+  "description": "JavaScript practical challenge: functions, expressions, var/let/const, hoisting and TDZ",
+  "scripts": {
+    "step1": "node step1-function-declarations.js",
+    "step2": "node step2-function-expressions.js",
+    "step3": "node step3-var-let-const.js",
+    "step4": "node step4-hoisting-tdz.js",
+    "step5": "node step5-smart-calculator.js",
+    "all": "npm run step1 && npm run step2 && npm run step3 && npm run step4 && npm run step5"
+  },
+  "license": "MIT"
+}
